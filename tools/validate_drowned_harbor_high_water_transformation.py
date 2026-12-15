@@ -932,19 +932,19 @@ def validate_manifest_and_production_boundary(
         "P0.18 input or autoload registration entered project.godot",
     )
     dependencies = package_json.get("devDependencies", {})
-    require(dependencies.get("wrangler") == "4.171.0", "Wrangler direct pin changed")
+    require(dependencies.get("wrangler") == "4.173.1", "Wrangler direct pin changed")
     require(
-        dependencies.get("@cloudflare/workers-types") == "5.20261201.1",
+        dependencies.get("@cloudflare/workers-types") == "5.20261210.1",
         "Workers Types direct pin changed",
     )
     lock_packages = package_lock.get("packages", {})
     require(
-        lock_packages.get("node_modules/wrangler", {}).get("version") == "4.171.0",
+        lock_packages.get("node_modules/wrangler", {}).get("version") == "4.173.1",
         "lock Wrangler changed",
     )
     require(
         lock_packages.get("node_modules/miniflare", {}).get("version")
-        == "5.20261201.0-beta",
+        == "5.20261208.1",
         "lock Miniflare changed",
     )
     require(

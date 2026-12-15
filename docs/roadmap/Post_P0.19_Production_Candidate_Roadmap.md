@@ -63,7 +63,7 @@ There is no active successor release after this reconciliation. Any human-author
 
 Alpha.3 governs Cooperative seats 1–8, Hidden Betrayer seats 3–8, and Outbreak seats 2–8; six roles; Living, Bellmarked, and Tidebound objectives; active continuation; 12 items; 12 cards; eight resources; 12 hazards; 19 encounters; rescue; bounded public-input Director variation; seven endings; snapshot v3 migration; and repeated-session replayability.
 
-The Companion audit remediation uses reviewed exact npm overrides for PostCSS `8.5.23` and Undici `7.30.1`, while preserving Wrangler `4.171.0`, Workers Types `5.20261201.1`, Miniflare `5.20261201.0-beta`, and Sharp `0.35.5`.
+The Companion audit remediation uses reviewed exact npm overrides for PostCSS `8.5.23` and Undici `7.30.1`, while preserving Wrangler `4.173.1`, Workers Types `5.20261210.1`, Miniflare `5.20261208.1`, and Sharp `0.35.5`.
 
 ## Quality and security baseline
 
