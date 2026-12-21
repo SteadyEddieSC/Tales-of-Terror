@@ -12,9 +12,9 @@ docopt-ng==0.9.0 \
     --hash=sha256:91c6da10b5bb6f2e9e25345829fb8278c78af019f6fc40887ad49b060483b1d7 \
     --hash=sha256:bfe4c8b03f9fca424c24ee0b4ffa84bf7391cb18c29ce0f6a8227a3b01b81ff9
     # via gdtoolkit
-gdtoolkit==4.5.0 \
-    --hash=sha256:1ab17fb5400d86e4ae66d9c94992f4e3a9b6c27d618d4094782e66101efb3e9a \
-    --hash=sha256:f25c5bf7f7fe861e1127164c5d73e0a7fb204ec74cf05d375b76a5dcf8610cdb
+gdtoolkit==4.8.0 \
+    --hash=sha256:357813d4802f12284451ed242ced779a5f11682f0310879e40149729d6812d61 \
+    --hash=sha256:b11d8fe5549d1b31361e323d51d5a5bb359010c12f3a3472c3c838fb0eee90fb
     # via -r requirements-dev.in
 lark==1.2.2 \
     --hash=sha256:c2276486b02f0f1b90be155f2c8ba4a8e194d42775786db622faccd652d8e80c \
@@ -223,9 +223,3 @@ six==1.17.0 \
     --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
     --hash=sha256:ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81
     # via mando
-
-# The following packages are considered to be unsafe in a requirements file:
-setuptools==84.1.0 \
-    --hash=sha256:23657205b63d4d31395ab917815247f694aafad28cd21316bf5fd45a51048ea0 \
-    --hash=sha256:5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9
-    # via gdtoolkit
